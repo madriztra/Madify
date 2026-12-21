@@ -27,7 +27,7 @@ The whole app, from tabs to settings, is native Rust code under 1 MB. Web pages 
 | | |
 | --- | --- |
 | **Living Crater** | A volcano on your home page. Its lava grows as memory use rises, and its sky follows the time of day. |
-| **Ember tab** | A private tab that burns itself, its history, and its cookies after 5 to 60 minutes. |
+| **Ember tab** | A private tab that burns itself, its history, and its cookies after 5 to 60 minutes. Your normal tabs stay signed in. |
 | **Fire meter** | Live memory use in the toolbar. One click puts every other tab to sleep without closing it. |
 | **Memory limit** | Choose a ceiling. Past it, tabs you are not looking at go to sleep right away. |
 
