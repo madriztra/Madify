@@ -2,7 +2,7 @@
 
 <h1 align="center">Madify</h1>
 
-<p align="center"><b>A light, warm web browser for Windows, written in Rust.</b></p>
+<p align="center"><b>A lightweight web browser for Windows 10 and 11, written in Rust.</b></p>
 
 <p align="center">
   <a href="https://github.com/madriztra/Madify/releases/latest"><img src="https://img.shields.io/github/v/release/madriztra/Madify?color=e02a55&label=version" alt="Latest version"></a>
@@ -16,7 +16,7 @@
   &nbsp;·&nbsp; <a href="https://getmadify.github.io/guide.html">Guide</a>
 </p>
 
-![Madify home page](images/home.png)
+![Madify, a lightweight web browser for Windows, showing its volcano home page](images/home.png)
 
 ## Why Madify
 
@@ -44,12 +44,12 @@ The whole app, from tabs to settings, is native Rust code under 1 MB. Web pages 
 
 <table>
   <tr>
-    <td><img src="images/themes.png" alt="Theme picker"></td>
-    <td><img src="images/downloads.png" alt="Downloads page"></td>
+    <td><img src="images/themes.png" alt="Madify settings with 12 browser themes"></td>
+    <td><img src="images/downloads.png" alt="Madify download manager with real speed and time left"></td>
   </tr>
   <tr>
-    <td><img src="images/dns.png" alt="DNS settings with the Neon theme"></td>
-    <td><img src="images/light.png" alt="Light mode with the Ocean theme"></td>
+    <td><img src="images/dns.png" alt="Encrypted DNS settings in the Neon theme"></td>
+    <td><img src="images/light.png" alt="Madify light mode in the Ocean theme"></td>
   </tr>
 </table>
 
@@ -83,13 +83,15 @@ To remove Madify, open **Settings → Apps → Installed apps** in Windows. Your
 
 ## Privacy
 
-Bookmarks, history, and settings stay on your computer. Madify has no server of its own and collects no usage data. It contacts GitHub to look for new versions, and you can turn that off in **Settings → About**. The WebView2 engine is made by Microsoft and follows Microsoft's own privacy terms.
+Bookmarks, history, and settings stay on your computer. Madify has no server of its own and collects no usage data. It contacts GitHub to look for new versions, and you can turn that off in **Settings → About**. The WebView2 engine is made by Microsoft and follows Microsoft's own privacy terms. Read the full [privacy policy](https://getmadify.github.io/privacy.html).
 
 ## Not included yet
 
 Chrome Web Store extensions, sync between computers, and more than one normal window.
 
 ## Feedback
+
+If Madify is useful to you, a star helps other people find it.
 
 Found a problem or have an idea? [Open an issue](https://github.com/madriztra/Madify/issues) with your Windows version and the steps to repeat it.
 
