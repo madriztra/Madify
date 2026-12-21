@@ -1,0 +1,98 @@
+<p align="center"><img src="images/icon.png" width="128" alt="Madify icon"></p>
+
+<h1 align="center">Madify</h1>
+
+<p align="center"><b>A light, warm web browser for Windows, written in Rust.</b></p>
+
+<p align="center">
+  <a href="https://github.com/madriztra/Madify/releases/latest"><img src="https://img.shields.io/github/v/release/madriztra/Madify?color=e02a55&label=version" alt="Latest version"></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-ff7a2f" alt="Windows 10 and 11">
+  <img src="https://img.shields.io/badge/installer-1.4%20MB-ffa63a" alt="Installer size 1.4 MB">
+</p>
+
+<p align="center">
+  <a href="https://github.com/madriztra/Madify/releases/latest/download/Madify-Setup.exe"><b>Download for Windows</b></a>
+  &nbsp;·&nbsp; <a href="https://getmadify.github.io/">Website</a>
+  &nbsp;·&nbsp; <a href="https://getmadify.github.io/guide.html">Guide</a>
+</p>
+
+![Madify home page](images/home.png)
+
+## Why Madify
+
+The whole app, from tabs to settings, is native Rust code under 1 MB. Web pages are rendered by Microsoft's WebView2 (Chromium), which Windows 11 already includes, so sites work the way you expect. The web engine only starts when you open a website.
+
+## Signature features
+
+| | |
+| --- | --- |
+| **Living Crater** | A volcano on your home page. Its lava grows as memory use rises, and its sky follows the time of day. |
+| **Ember tab** | A private tab that burns itself, its history, and its cookies after 5 to 60 minutes. |
+| **Fire meter** | Live memory use in the toolbar. One click puts every other tab to sleep without closing it. |
+| **Memory limit** | Choose a ceiling. Past it, tabs you are not looking at go to sleep right away. |
+
+## Everything else
+
+- **12 themes** that recolor the whole window, with dark mode and a soft light mode
+- **6 built-in wallpapers**, or your own image
+- **Downloads** with real speed, time left, pause, and resume
+- **Encrypted DNS**: Google, Cloudflare, Quad9, AdGuard, OpenDNS, CleanBrowsing, or your own server
+- **Ad and tracker blocking** for common third-party ad networks (YouTube video ads are not blocked)
+- **Four languages:** English, Indonesia, Español, 中文
+- Bookmarks, history, private windows, zoom, print, find in page, and session restore
+- Update notices inside the browser, checked against the release's SHA-256 before installing
+
+<table>
+  <tr>
+    <td><img src="images/themes.png" alt="Theme picker"></td>
+    <td><img src="images/downloads.png" alt="Downloads page"></td>
+  </tr>
+  <tr>
+    <td><img src="images/dns.png" alt="DNS settings with the Neon theme"></td>
+    <td><img src="images/light.png" alt="Light mode with the Ocean theme"></td>
+  </tr>
+</table>
+
+## Install
+
+1. Download **Madify-Setup.exe** from the [latest release](https://github.com/madriztra/Madify/releases/latest).
+2. Open it and choose **Install now**. No administrator rights are needed.
+3. If Madify is already installed, the installer finds it and offers to update it.
+
+Madify is not code-signed yet, so Windows SmartScreen may show a warning. Compare the file's SHA-256 with the one on the release page before choosing **More info → Run anyway**.
+
+To remove Madify, open **Settings → Apps → Installed apps** in Windows. Your bookmarks and history stay unless you choose to delete them.
+
+**Requirements:** Windows 10 or 11 (64-bit) and the [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/), included in Windows 11.
+
+![Madify installer](images/installer.png)
+
+## Shortcuts
+
+| Keys | Action |
+| --- | --- |
+| `Ctrl+T` / `Ctrl+W` / `Ctrl+Shift+T` | New tab / close / reopen |
+| `Ctrl+Shift+E` | Ember tab |
+| `Ctrl+Shift+N` | Private window |
+| `Ctrl+Tab` | Switch tab |
+| `Ctrl+L` | Address bar |
+| `Ctrl+D` / `Ctrl+Shift+O` | Bookmark this page / all bookmarks |
+| `Ctrl+H` / `Ctrl+J` | History / downloads |
+| `Ctrl+F` | Find in page |
+| `F11`, then `F11` or `Esc` | Enter and leave full screen |
+
+## Privacy
+
+Bookmarks, history, and settings stay on your computer. Madify has no server of its own and collects no usage data. It contacts GitHub to look for new versions, and you can turn that off in **Settings → About**. The WebView2 engine is made by Microsoft and follows Microsoft's own privacy terms.
+
+## Not included yet
+
+Chrome Web Store extensions, sync between computers, and more than one normal window.
+
+## Feedback
+
+Found a problem or have an idea? [Open an issue](https://github.com/madriztra/Madify/issues) with your Windows version and the steps to repeat it.
+
+---
+
+© 2026 madriztra. All rights reserved. This repository holds releases and documentation; the source code is not published.
