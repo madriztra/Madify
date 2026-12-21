@@ -45,6 +45,10 @@ Madify belum punya tanda tangan digital, jadi Windows SmartScreen bisa memunculk
 
 **Kebutuhan:** Windows 10 atau 11 (64-bit) dan [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/), yang sudah ada di Windows 11.
 
+## Linux dan macOS
+
+Belum tersedia. Versi [Linux](https://github.com/madriztra/Madify/issues/1) direncanakan dan versi [macOS](https://github.com/madriztra/Madify/issues/2) masih dipertimbangkan, keduanya belum punya tanggal rilis. Beri 👍 di issue yang kamu inginkan.
+
 ## Privasi
 
 Bookmark, riwayat, dan pengaturan tetap di komputermu. Madify tidak punya server sendiri dan tidak mengumpulkan data pemakaian. Baca [kebijakan privasi](https://getmadify.github.io/privacy.html).

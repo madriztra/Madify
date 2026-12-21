@@ -111,7 +111,7 @@ It blocks common third-party ad networks and trackers. It does not block YouTube
 Yes, in **Settings → DNS**. Only Madify uses it, so your Windows settings stay the same.
 
 **Does it run on macOS or Linux?**
-No, Madify is made for 64-bit Windows.
+Not yet. [Linux](https://github.com/madriztra/Madify/issues/1) is planned and [macOS](https://github.com/madriztra/Madify/issues/2) is under consideration, with no release date for either. Add a 👍 to the one you want.
 
 ## Not included yet
 
