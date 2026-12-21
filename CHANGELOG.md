@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1 (2026-12-21)
+
+- The installer can run without a window: `Madify-Setup.exe --silent`
+- Silent uninstall for package managers; bookmarks and history are kept
+- The installer never replaces a newer version when it runs silently
+
 ## 1.0.0 (2026-12-21)
 
 First release.
