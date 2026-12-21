@@ -14,9 +14,14 @@
   <a href="https://github.com/madriztra/Madify/releases/latest/download/Madify-Setup.exe"><b>Download for Windows</b></a>
   &nbsp;·&nbsp; <a href="https://getmadify.github.io/">Website</a>
   &nbsp;·&nbsp; <a href="https://getmadify.github.io/guide.html">Guide</a>
+  &nbsp;·&nbsp; <a href="README.id.md">Bahasa Indonesia</a>
 </p>
 
 ![Madify, a lightweight web browser for Windows, showing its volcano home page](images/home.png)
+
+**Madify is a free, lightweight web browser for Windows 10 and Windows 11.** It has 12 color themes, encrypted DNS, ad and tracker blocking, a download manager, and private tabs that close themselves.
+
+[Features](#signature-features) · [Install](#install) · [Shortcuts](#shortcuts) · [Privacy](#privacy) · [FAQ](#faq) · [Changelog](CHANGELOG.md)
 
 ## Why Madify
 
@@ -85,6 +90,29 @@ To remove Madify, open **Settings → Apps → Installed apps** in Windows. Your
 
 Bookmarks, history, and settings stay on your computer. Madify has no server of its own and collects no usage data. It contacts GitHub to look for new versions, and you can turn that off in **Settings → About**. The WebView2 engine is made by Microsoft and follows Microsoft's own privacy terms. Read the full [privacy policy](https://getmadify.github.io/privacy.html).
 
+## FAQ
+
+**Is Madify free?**
+Yes. There are no ads, accounts, or paid features.
+
+**Is Madify a Chromium browser?**
+Web pages are rendered by Microsoft WebView2, which is based on Chromium. The window, tabs, menus, settings, and home page are Madify's own Rust code.
+
+**Is Madify open source?**
+No. This repository holds the releases, documentation, and issue tracker.
+
+**How much memory does it use?**
+Before you open a website, only the small Madify app is running. After that, memory depends on the sites you open. The fire meter shows the current total, and the memory limit puts idle tabs to sleep.
+
+**Does it block ads?**
+It blocks common third-party ad networks and trackers. It does not block YouTube video ads.
+
+**Can I change the DNS server?**
+Yes, in **Settings → DNS**. Only Madify uses it, so your Windows settings stay the same.
+
+**Does it run on macOS or Linux?**
+No, Madify is made for 64-bit Windows.
+
 ## Not included yet
 
 Chrome Web Store extensions, sync between computers, and more than one normal window.
@@ -93,7 +121,7 @@ Chrome Web Store extensions, sync between computers, and more than one normal wi
 
 If Madify is useful to you, a star helps other people find it.
 
-Found a problem or have an idea? [Open an issue](https://github.com/madriztra/Madify/issues) with your Windows version and the steps to repeat it.
+Found a problem or have an idea? [Open an issue](https://github.com/madriztra/Madify/issues/new/choose). See [how to contribute](CONTRIBUTING.md) and [how to report a security problem](SECURITY.md).
 
 ---
 

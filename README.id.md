@@ -1,0 +1,58 @@
+<p align="center"><img src="images/icon.png" width="128" alt="Ikon Madify"></p>
+
+<h1 align="center">Madify</h1>
+
+<p align="center"><b>Browser ringan untuk Windows 10 dan 11, ditulis dengan Rust.</b></p>
+
+<p align="center">
+  <a href="https://github.com/madriztra/Madify/releases/latest/download/Madify-Setup.exe"><b>Unduh untuk Windows</b></a>
+  &nbsp;·&nbsp; <a href="https://getmadify.github.io/">Website</a>
+  &nbsp;·&nbsp; <a href="https://getmadify.github.io/guide.html">Panduan</a>
+  &nbsp;·&nbsp; <a href="README.md">English</a>
+</p>
+
+![Madify, browser ringan untuk Windows, dengan gunung api di beranda](images/home.png)
+
+**Madify adalah browser gratis dan ringan untuk Windows 10 dan Windows 11.** Ada 12 tema warna, DNS terenkripsi, pemblokir iklan dan pelacak, pengelola unduhan, dan tab privat yang menutup sendiri.
+
+## Fitur khas
+
+| | |
+| --- | --- |
+| **Kawah Hidup** | Gunung api di beranda. Lavanya membesar saat memori naik, dan langitnya mengikuti jam. |
+| **Tab Bara** | Tab privat yang menutup sendiri beserta riwayat dan cookie-nya setelah 5 sampai 60 menit. Login di tab biasa tetap aman. |
+| **Meter Api** | Pemakaian memori langsung di toolbar. Satu klik menidurkan semua tab lain tanpa menutupnya. |
+| **Batas memori** | Tentukan batasnya. Kalau terlewati, tab yang tidak sedang dilihat langsung ditidurkan. |
+
+## Fitur lainnya
+
+- 12 tema, 6 wallpaper bawaan atau gambar sendiri, mode gelap, dan mode terang yang lembut
+- Unduhan dengan kecepatan asli, sisa waktu, jeda, dan lanjutkan
+- DNS terenkripsi: Google, Cloudflare, Quad9, AdGuard, OpenDNS, CleanBrowsing, atau server sendiri
+- Pemblokiran jaringan iklan dan pelacak pihak ketiga yang umum (iklan video YouTube tidak diblokir)
+- Bahasa Indonesia, English, Español, dan 中文
+- Bookmark, riwayat, jendela privat, zoom, cetak, cari di halaman, dan pemulihan sesi
+
+![Pengaturan tema Madify](images/themes.png)
+
+## Pasang
+
+1. Unduh **Madify-Setup.exe** dari [rilis terbaru](https://github.com/madriztra/Madify/releases/latest).
+2. Buka, pilih **Indonesia**, lalu **Pasang sekarang**. Tidak perlu hak administrator.
+3. Kalau Madify sudah terpasang, installer akan mendeteksinya dan menawarkan pembaruan.
+
+Madify belum punya tanda tangan digital, jadi Windows SmartScreen bisa memunculkan peringatan. Cocokkan SHA-256 berkasnya dengan halaman rilis sebelum memilih **More info → Run anyway**.
+
+**Kebutuhan:** Windows 10 atau 11 (64-bit) dan [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/), yang sudah ada di Windows 11.
+
+## Privasi
+
+Bookmark, riwayat, dan pengaturan tetap di komputermu. Madify tidak punya server sendiri dan tidak mengumpulkan data pemakaian. Baca [kebijakan privasi](https://getmadify.github.io/privacy.html).
+
+## Masukan
+
+Ada masalah atau ide? [Buat issue](https://github.com/madriztra/Madify/issues/new/choose), boleh dalam bahasa Indonesia.
+
+---
+
+© 2026 madriztra. Hak cipta dilindungi. Repo ini berisi rilis dan dokumentasi; kode sumbernya tidak dipublikasikan.

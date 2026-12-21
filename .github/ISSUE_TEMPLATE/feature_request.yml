@@ -1,0 +1,14 @@
+name: Feature request
+description: Suggest an idea for Madify
+labels: [enhancement]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What do you want to do?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could Madify help?
