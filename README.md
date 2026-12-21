@@ -66,6 +66,21 @@ The whole app, from tabs to settings, is native Rust code under 1 MB. Web pages 
 
 Madify is not code-signed yet, so Windows SmartScreen may show a warning. Compare the file's SHA-256 with the one on the release page before choosing **More info → Run anyway**.
 
+### Install from PowerShell
+
+Version 1.0.1 and later can install without a window:
+
+```powershell
+$f = "$env:TEMP\Madify-Setup.exe"
+Invoke-WebRequest https://github.com/madriztra/Madify/releases/latest/download/Madify-Setup.exe -OutFile $f
+Get-FileHash $f
+Start-Process $f --silent -Wait
+```
+
+`Get-FileHash` prints the SHA-256, so you can compare it with the release page. Run the same commands to update. Close Madify first.
+
+### Remove
+
 To remove Madify, open **Settings → Apps → Installed apps** in Windows. Your bookmarks and history stay unless you choose to delete them.
 
 **Requirements:** Windows 10 or 11 (64-bit) and the [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/), included in Windows 11.

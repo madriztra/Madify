@@ -43,6 +43,19 @@
 
 Madify belum punya tanda tangan digital, jadi Windows SmartScreen bisa memunculkan peringatan. Cocokkan SHA-256 berkasnya dengan halaman rilis sebelum memilih **More info → Run anyway**.
 
+### Pasang lewat PowerShell
+
+Versi 1.0.1 ke atas bisa dipasang tanpa jendela:
+
+```powershell
+$f = "$env:TEMP\Madify-Setup.exe"
+Invoke-WebRequest https://github.com/madriztra/Madify/releases/latest/download/Madify-Setup.exe -OutFile $f
+Get-FileHash $f
+Start-Process $f --silent -Wait
+```
+
+`Get-FileHash` menampilkan SHA-256, supaya bisa kamu cocokkan dengan halaman rilis. Perintah yang sama juga dipakai untuk memperbarui. Tutup Madify dulu.
+
 **Kebutuhan:** Windows 10 atau 11 (64-bit) dan [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/), yang sudah ada di Windows 11.
 
 ## Linux dan macOS
