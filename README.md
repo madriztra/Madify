@@ -93,7 +93,7 @@ Bookmarks, history, and settings stay on your computer. Madify has no server of 
 ## FAQ
 
 **Is Madify free?**
-Yes. There are no ads, accounts, or paid features.
+Yes. It has no ads of its own or paid features, and you do not need an account.
 
 **Is Madify a Chromium browser?**
 Web pages are rendered by Microsoft WebView2, which is based on Chromium. The window, tabs, menus, settings, and home page are Madify's own Rust code.
