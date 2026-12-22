@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/madriztra/Madify/releases/latest"><img src="https://img.shields.io/github/v/release/madriztra/Madify?color=e02a55&label=version" alt="Latest version"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-ff7a2f" alt="Windows 10 and 11">
-  <img src="https://img.shields.io/badge/installer-2.2%20MB-ffa63a" alt="Installer size 2.2 MB">
+  <img src="https://img.shields.io/badge/installer-1.5%20MB-ffa63a" alt="Installer size 1.5 MB">
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 
 ## Why Madify
 
-The whole app, from tabs to settings, is native Rust, about 1.4 MB. Web pages are rendered by Microsoft's WebView2 (Chromium), which Windows 11 already includes, so sites work the way you expect. The web engine only starts when you open a website.
+The whole app, from tabs to settings, is native Rust, about 1.1 MB. Web pages are rendered by Microsoft's WebView2 (Chromium), which Windows 11 already includes, so sites work the way you expect. The web engine only starts when you open a website.
 
 ## Built with
 

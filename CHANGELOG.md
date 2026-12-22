@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.2 (2026-12-22)
+
+- New app icon: the Madify flame mark, now fully transparent with no background tile.
+- Submitted to the Windows Package Manager (winget) so Madify can be installed with `winget install`.
+
 ## 1.1.1 (2026-12-22)
 
 - **Much stronger ad blocking.** YouTube video ads (pre-roll and mid-roll) are now removed before the player reaches them, not just skipped. A long-standing bug stopped the ad script from running at all; it is fixed.
