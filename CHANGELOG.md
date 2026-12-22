@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.1 (2026-12-22)
+
+- **Much stronger ad blocking.** YouTube video ads (pre-roll and mid-roll) are now removed before the player reaches them, not just skipped. A long-standing bug stopped the ad script from running at all; it is fixed.
+- Ad units are now hidden across every site, Brave-style, and the ad and tracker blocklist roughly doubled to cover many more networks.
+- On Spotify, banner ads and trackers are blocked. (Free-tier audio ads are streamed by Spotify itself and can't be removed on the web without breaking playback.)
+
 ## 1.1.0 (2026-12-22)
 
 - **Open source.** The full source code is now public at [madriztra/Madify-Source](https://github.com/madriztra/Madify-Source) under the MIT license.
