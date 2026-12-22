@@ -15,6 +15,14 @@
 
 **Madify adalah browser gratis dan ringan untuk Windows 10 dan Windows 11.** Ada 12 tema warna, DNS terenkripsi, pemblokir iklan dan pelacak, pengelola unduhan, dan tab privat yang menutup sendiri.
 
+## Dibangun dengan
+
+- **Rust** — seluruh browser: jendela, tab, menu, pengaturan, beranda
+- **Win32 API + GDI+** — jendela native dan antarmuka yang digambar sendiri
+- **Microsoft WebView2 (Chromium)** — merender halaman web; sudah ada di Windows 11
+- **WinHTTP** — cek pembaruan dan unduhan
+- **Chrome Web Store (CRX3)** — memasang ekstensi
+
 ## Fitur khas
 
 | | |
@@ -29,7 +37,7 @@
 - 12 tema, 6 wallpaper bawaan atau gambar sendiri, mode gelap, dan mode terang yang lembut
 - Unduhan dengan kecepatan asli, sisa waktu, jeda, dan lanjutkan
 - DNS terenkripsi: Google, Cloudflare, Quad9, AdGuard, OpenDNS, CleanBrowsing, atau server sendiri
-- Pemblokiran jaringan iklan dan pelacak pihak ketiga yang umum (iklan video YouTube tidak diblokir)
+- Pemblokiran iklan dan pelacak yang umum, plus iklan YouTube dan Spotify
 - Bahasa Indonesia, English, Español, dan 中文
 - Bookmark, riwayat, jendela privat, zoom, cetak, cari di halaman, dan pemulihan sesi
 
@@ -68,8 +76,8 @@ Bookmark, riwayat, dan pengaturan tetap di komputermu. Madify tidak punya server
 
 ## Masukan
 
-Ada masalah atau ide? [Buat issue](https://github.com/madriztra/Madify/issues/new/choose), boleh dalam bahasa Indonesia.
+Ada masalah atau ide? [Buat issue](https://github.com/madriztra/Madify/issues/new/choose), boleh dalam bahasa Indonesia. Mau bantu kodenya? Madify kini open source di [madriztra/Madify-Source](https://github.com/madriztra/Madify-Source) — lihat [cara berkontribusi](CONTRIBUTING.md).
 
 ---
 
-© 2026 madriztra. Hak cipta dilindungi. Repo ini berisi rilis dan dokumentasi; kode sumbernya tidak dipublikasikan.
+© 2026 madriztra. Madify open source di bawah [lisensi MIT](https://github.com/madriztra/Madify-Source/blob/main/LICENSE); kode sumbernya ada di [madriztra/Madify-Source](https://github.com/madriztra/Madify-Source). Repo ini berisi rilis, dokumentasi, dan pelacak issue.

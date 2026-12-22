@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.1.0 (2026-12-22)
+
+- **Open source.** The full source code is now public at [madriztra/Madify-Source](https://github.com/madriztra/Madify-Source) under the MIT license.
+- **Extensions** from the Chrome Web Store: install them, pin their icons to the toolbar, and manage each one from a right-click menu.
+- **Tab groups** with names, colors, and collapse, plus **pinned tabs**, in both the top and vertical tab bars.
+- **Reader mode** for a clean, distraction-free page.
+- **Vertical tabs**, **picture-in-picture**, **set Madify as the default browser**, and **bookmark import** from Chrome, Edge, Brave, Vivaldi, or Opera.
+- Ad and tracker blocking now also hides YouTube and Spotify ads; five search engines to choose from.
+- Favicons are remembered, bookmarks can be added by hand, and the app icon is now transparent.
+
 ## 1.0.1 (2026-12-21)
 
 - The installer can run without a window: `Madify-Setup.exe --silent`

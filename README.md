@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/madriztra/Madify/releases/latest"><img src="https://img.shields.io/github/v/release/madriztra/Madify?color=e02a55&label=version" alt="Latest version"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-ff7a2f" alt="Windows 10 and 11">
-  <img src="https://img.shields.io/badge/installer-1.4%20MB-ffa63a" alt="Installer size 1.4 MB">
+  <img src="https://img.shields.io/badge/installer-2.2%20MB-ffa63a" alt="Installer size 2.2 MB">
 </p>
 
 <p align="center">
@@ -21,11 +21,19 @@
 
 **Madify is a free, lightweight web browser for Windows 10 and Windows 11.** It has 12 color themes, encrypted DNS, ad and tracker blocking, a download manager, and private tabs that close themselves.
 
-[Features](#signature-features) · [Install](#install) · [Shortcuts](#shortcuts) · [Privacy](#privacy) · [FAQ](#faq) · [Changelog](CHANGELOG.md)
+[Features](#signature-features) · [Install](#install) · [Shortcuts](#shortcuts) · [Privacy](#privacy) · [FAQ](#faq) · [Source](https://github.com/madriztra/Madify-Source) · [Changelog](CHANGELOG.md)
 
 ## Why Madify
 
-The whole app, from tabs to settings, is native Rust code under 1 MB. Web pages are rendered by Microsoft's WebView2 (Chromium), which Windows 11 already includes, so sites work the way you expect. The web engine only starts when you open a website.
+The whole app, from tabs to settings, is native Rust, about 1.4 MB. Web pages are rendered by Microsoft's WebView2 (Chromium), which Windows 11 already includes, so sites work the way you expect. The web engine only starts when you open a website.
+
+## Built with
+
+- **Rust** — the entire browser: window, tabs, menus, settings, home page
+- **Win32 API + GDI+** — the native window and its own-drawn interface
+- **Microsoft WebView2 (Chromium)** — renders web pages; included with Windows 11
+- **WinHTTP** — update checks and downloads
+- **Chrome Web Store (CRX3)** — installing extensions
 
 ## Signature features
 
@@ -42,7 +50,7 @@ The whole app, from tabs to settings, is native Rust code under 1 MB. Web pages 
 - **6 built-in wallpapers**, or your own image
 - **Downloads** with real speed, time left, pause, and resume
 - **Encrypted DNS**: Google, Cloudflare, Quad9, AdGuard, OpenDNS, CleanBrowsing, or your own server
-- **Ad and tracker blocking** for common third-party ad networks (YouTube video ads are not blocked)
+- **Ad and tracker blocking** for common ad networks and trackers, plus YouTube and Spotify ads
 - **Four languages:** English, Indonesia, Español, 中文
 - Bookmarks, history, private windows, zoom, print, find in page, and session restore
 - Update notices inside the browser, checked against the release's SHA-256 before installing
@@ -114,13 +122,13 @@ Yes. It has no ads of its own or paid features, and you do not need an account.
 Web pages are rendered by Microsoft WebView2, which is based on Chromium. The window, tabs, menus, settings, and home page are Madify's own Rust code.
 
 **Is Madify open source?**
-No. This repository holds the releases, documentation, and issue tracker.
+Yes. Madify is open source under the [MIT license](https://github.com/madriztra/Madify-Source/blob/main/LICENSE). The full source code is at [madriztra/Madify-Source](https://github.com/madriztra/Madify-Source), and contributions are welcome. This repository holds the releases, documentation, and issue tracker.
 
 **How much memory does it use?**
 Before you open a website, only the small Madify app is running. After that, memory depends on the sites you open. The fire meter shows the current total, and the memory limit puts idle tabs to sleep.
 
 **Does it block ads?**
-It blocks common third-party ad networks and trackers. It does not block YouTube video ads.
+It blocks common ad networks and trackers, and hides YouTube and Spotify ads. Spotify audio ads mixed into the music stream cannot be removed.
 
 **Can I change the DNS server?**
 Yes, in **Settings → DNS**. Only Madify uses it, so your Windows settings stay the same.
@@ -130,14 +138,14 @@ Not yet. [Linux](https://github.com/madriztra/Madify/issues/1) is planned and [m
 
 ## Not included yet
 
-Chrome Web Store extensions, sync between computers, and more than one normal window.
+Sync between computers and more than one normal window.
 
 ## Feedback
 
 If Madify is useful to you, a star helps other people find it.
 
-Found a problem or have an idea? [Open an issue](https://github.com/madriztra/Madify/issues/new/choose). See [how to contribute](CONTRIBUTING.md) and [how to report a security problem](SECURITY.md).
+Found a problem or have an idea? [Open an issue](https://github.com/madriztra/Madify/issues/new/choose). Want to help with the code? Madify is open source at [madriztra/Madify-Source](https://github.com/madriztra/Madify-Source) — see [how to contribute](CONTRIBUTING.md) and [how to report a security problem](SECURITY.md).
 
 ---
 
-© 2026 madriztra. All rights reserved. This repository holds releases and documentation; the source code is not published.
+© 2026 madriztra. Madify is open source under the [MIT license](https://github.com/madriztra/Madify-Source/blob/main/LICENSE); the source code is at [madriztra/Madify-Source](https://github.com/madriztra/Madify-Source). This repository holds the releases, documentation, and issue tracker.
