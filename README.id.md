@@ -38,7 +38,11 @@
 - Unduhan dengan kecepatan asli, sisa waktu, jeda, dan lanjutkan
 - DNS terenkripsi: Google, Cloudflare, Quad9, AdGuard, OpenDNS, CleanBrowsing, atau server sendiri
 - Pemblokiran iklan dan pelacak yang umum, plus iklan YouTube dan Spotify
-- Bahasa Indonesia, English, Español, dan 中文
+- Terjemahan halaman langsung di tempat, ke sepuluh bahasa (`Alt+T`)
+- Ekstensi dari Chrome Web Store atau berkas `.crx`
+- Profil, grup tab, tab tersemat, dan tab vertikal dengan mode ringkas
+- Folder bookmark, serta impor dan ekspor bookmark
+- Bahasa Indonesia, English, Español, 中文, dan العربية
 - Bookmark, riwayat, jendela privat, zoom, cetak, cari di halaman, dan pemulihan sesi
 
 ![Pengaturan tema Madify](images/themes.png)
@@ -72,7 +76,7 @@ Belum tersedia. Versi [Linux](https://github.com/madriztra/Madify/issues/1) dire
 
 ## Privasi
 
-Bookmark, riwayat, dan pengaturan tetap di komputermu. Madify tidak punya server sendiri dan tidak mengumpulkan data pemakaian. Baca [kebijakan privasi](https://getmadify.github.io/privacy.html).
+Bookmark, riwayat, dan pengaturan tetap di komputermu. Madify tidak punya server sendiri dan tidak mengumpulkan data pemakaian. Saat kamu menerjemahkan halaman atau teks pilihan, teksnya dikirim ke Google Translate. Baca [kebijakan privasi](https://getmadify.github.io/privacy.html).
 
 ## Masukan
 

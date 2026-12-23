@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/madriztra/Madify/releases/latest"><img src="https://img.shields.io/github/v/release/madriztra/Madify?color=e02a55&label=version" alt="Latest version"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-ff7a2f" alt="Windows 10 and 11">
-  <img src="https://img.shields.io/badge/installer-1.5%20MB-ffa63a" alt="Installer size 1.5 MB">
+  <img src="https://img.shields.io/badge/installer-1.9%20MB-ffa63a" alt="Installer size 1.9 MB">
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 
 ## Why Madify
 
-The whole app, from tabs to settings, is native Rust, about 1.1 MB. Web pages are rendered by Microsoft's WebView2 (Chromium), which Windows 11 already includes, so sites work the way you expect. The web engine only starts when you open a website.
+The whole app, from tabs to settings, is native Rust, about 1.4 MB. Web pages are rendered by Microsoft's WebView2 (Chromium), which Windows 11 already includes, so sites work the way you expect. The web engine only starts when you open a website.
 
 ## Built with
 
@@ -51,7 +51,11 @@ The whole app, from tabs to settings, is native Rust, about 1.1 MB. Web pages ar
 - **Downloads** with real speed, time left, pause, and resume
 - **Encrypted DNS**: Google, Cloudflare, Quad9, AdGuard, OpenDNS, CleanBrowsing, or your own server
 - **Ad and tracker blocking** for common ad networks and trackers, plus YouTube and Spotify ads
-- **Four languages:** English, Indonesia, Español, 中文
+- **Page translation** right in place, in ten languages
+- **Extensions** from the Chrome Web Store or a `.crx` file
+- **Profiles**, tab groups, pinned tabs, and vertical tabs, with a compact mode
+- **Bookmark folders**, and import and export of bookmarks
+- **Five languages:** English, Indonesia, Español, 中文, العربية
 - Bookmarks, history, private windows, zoom, print, find in page, and session restore
 - Update notices inside the browser, checked against the release's SHA-256 before installing
 
@@ -107,11 +111,12 @@ To remove Madify, open **Settings → Apps → Installed apps** in Windows. Your
 | `Ctrl+D` / `Ctrl+Shift+O` | Bookmark this page / all bookmarks |
 | `Ctrl+H` / `Ctrl+J` | History / downloads |
 | `Ctrl+F` | Find in page |
+| `Alt+T` | Translate this page, or show the original |
 | `F11`, then `F11` or `Esc` | Enter and leave full screen |
 
 ## Privacy
 
-Bookmarks, history, and settings stay on your computer. Madify has no server of its own and collects no usage data. It contacts GitHub to look for new versions, and you can turn that off in **Settings → About**. The WebView2 engine is made by Microsoft and follows Microsoft's own privacy terms. Read the full [privacy policy](https://getmadify.github.io/privacy.html).
+Bookmarks, history, and settings stay on your computer. Madify has no server of its own and collects no usage data. It contacts GitHub to look for new versions, and you can turn that off in **Settings → About**. When you translate a page or selected text, that text is sent to Google Translate. The WebView2 engine is made by Microsoft and follows Microsoft's own privacy terms. Read the full [privacy policy](https://getmadify.github.io/privacy.html).
 
 ## FAQ
 

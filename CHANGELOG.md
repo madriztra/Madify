@@ -1,5 +1,33 @@
 # Changelog
 
+## 1.1.3 (2026-12-23)
+
+**New**
+
+- **Translate page.** Translate the page you are on, right in place, with the button in the address bar or `Alt+T`. Ten target languages. Quick translate for selected text is optional and off by default. The page text is sent to Google Translate only when you use it. Contributed by [@PhamTriHien](https://github.com/PhamTriHien). (#24)
+- **Bookmark folders.** Create, rename, and delete folders, and move bookmarks between them. (#22)
+- **Bookmark and history import.** Import bookmarks from an HTML file, or bookmarks and history from Chrome and other Chromium browsers on the same computer. Bookmarks can also be exported to HTML. (#12)
+- **Profiles**, each with its own tabs, bookmarks, history, and account. (#18)
+- **Compact vertical tabs** that show only icons and expand when you hover over them. (#25)
+- **Bookmarks bar only on new tab**, and an arrow for the bookmarks that do not fit. (#27)
+- **Reduce SSD writes**: keep the web cache in memory instead of on disk. (#21)
+- **Arabic** (العربية), written right to left. (#20)
+- **Load an extension from a `.crx` file.** (#16)
+- Cleaner frameless window, sharper website logos in bookmarks, and developer tools that match your theme.
+
+**Faster and lighter**
+
+- YouTube uses less memory: about 20% less in our test with a 720p video.
+- Going back and forward shows recent pages instantly instead of loading them again.
+
+**Fixed**
+
+- Extensions that failed to download, or installed but did not work, now work. The Chrome Web Store's own "Add to Chrome" button opens Madify's install dialog, with help from [@PhamTriHien](https://github.com/PhamTriHien). (#16)
+- Userscripts in extensions such as Tampermonkey now run. (#19)
+- Downloads no longer stay at 100% after the file is complete. (#23)
+- `Ctrl+A` selects the whole address in the address bar. (#15)
+- The back button on the mouse goes to the start page when a tab has no earlier page. (#26)
+
 ## 1.1.2 (2026-12-22)
 
 - New app icon: the Madify flame mark, now fully transparent with no background tile.
