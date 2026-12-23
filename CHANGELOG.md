@@ -7,7 +7,7 @@
 - **Translate page.** Translate the page you are on, right in place, with the button in the address bar or `Alt+T`. Ten target languages. Quick translate for selected text is optional and off by default. The page text is sent to Google Translate only when you use it. Contributed by [@PhamTriHien](https://github.com/PhamTriHien). (#24)
 - **Bookmark folders.** Create, rename, and delete folders, and move bookmarks between them. (#22)
 - **Bookmark and history import.** Import bookmarks from an HTML file, or bookmarks and history from Chrome and other Chromium browsers on the same computer. Bookmarks can also be exported to HTML. (#12)
-- **Profiles**, each with its own tabs, bookmarks, history, and account. (#18)
+- **Profiles**, each with its own tabs, bookmarks, history, and website sign-ins. (#18)
 - **Compact vertical tabs** that show only icons and expand when you hover over them. (#25)
 - **Bookmarks bar only on new tab**, and an arrow for the bookmarks that do not fit. (#27)
 - **Reduce SSD writes**: keep the web cache in memory instead of on disk. (#21)
