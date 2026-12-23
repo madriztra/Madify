@@ -1,5 +1,29 @@
 # Changelog
 
+## 1.2.0 (2026-12-23)
+
+**New**
+
+- **Madify Portable.** Unzip `Madify-Portable.zip` and run `Madify.exe`. Everything stays in the `data` folder next to it. (#11)
+- **AMOLED color mode**: pure black for OLED screens, with any of the 12 themes. (#14)
+- **Compact layout** with a shorter tab bar and toolbar. (#14)
+- **Customize the toolbar.** Right-click it to choose which buttons it shows, including History, Bookmarks, and Downloads. (#14, #30)
+- **Customize the start page.** Right-click it to show or hide the clock, greeting and date, bookmarks, and bottom buttons. There is also a 12-hour clock. (#30)
+- **Sites that never sleep.** Right-click a tab, or manage the list in **Settings → Performance**. Useful for music, chat, and long-running pages. (#32)
+- **Paste and go** in the address bar menu, or with `Ctrl+Shift+V`. (#29)
+- **Load an extension from a folder**, and reload it after you change its code. (#14)
+
+**Fixed**
+
+- Downloads of `.exe` files no longer look unfinished at 100%, and closing Madify no longer loses the finished file. (#28)
+- Extensions that ask for site access while running, such as Cookie-Editor, no longer hang. Madify asks for that access when you install them. If you already have such an extension, remove it and install it again. (#31)
+- The right-click menu in text boxes now follows Madify's theme instead of always being white. (#30)
+- Clearer labels for turning an extension on and off.
+
+**Coming soon: Madify Engine**
+
+We are exploring a move from Microsoft WebView2 to our own web engine, **Madify Engine**, in a future update. It is still early and there is no release date yet.
+
 ## 1.1.3 (2026-12-23)
 
 **New**

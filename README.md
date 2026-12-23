@@ -46,14 +46,16 @@ The whole app, from tabs to settings, is native Rust, about 1.4 MB. Web pages ar
 
 ## Everything else
 
-- **12 themes** that recolor the whole window, with dark mode and a soft light mode
+- **12 themes** that recolor the whole window, with dark mode, AMOLED black, and a soft light mode
 - **6 built-in wallpapers**, or your own image
 - **Downloads** with real speed, time left, pause, and resume
 - **Encrypted DNS**: Google, Cloudflare, Quad9, AdGuard, OpenDNS, CleanBrowsing, or your own server
 - **Ad and tracker blocking** for common ad networks and trackers, plus YouTube and Spotify ads
 - **Page translation** right in place, in ten languages
-- **Extensions** from the Chrome Web Store or a `.crx` file
+- **Extensions** from the Chrome Web Store, a `.crx` file, or a folder
 - **Profiles**, tab groups, pinned tabs, and vertical tabs, with a compact mode
+- **Customizable toolbar and start page**, and a compact layout
+- **Sites that never sleep**, for music, chat, and long-running pages
 - **Bookmark folders**, and import and export of bookmarks
 - **Five languages:** English, Indonesia, Español, 中文, العربية
 - Bookmarks, history, private windows, zoom, print, find in page, and session restore
@@ -77,6 +79,10 @@ The whole app, from tabs to settings, is native Rust, about 1.4 MB. Web pages ar
 3. If Madify is already installed, the installer finds it and offers to update it.
 
 Madify is not code-signed yet, so Windows SmartScreen may show a warning. Compare the file's SHA-256 with the one on the release page before choosing **More info → Run anyway**.
+
+### Portable version
+
+Download **Madify-Portable.zip** from the [latest release](https://github.com/madriztra/Madify/releases/latest), unzip it, and run `Madify.exe`. Your data stays in the `data` folder next to it.
 
 ### Install from PowerShell
 
@@ -108,6 +114,7 @@ To remove Madify, open **Settings → Apps → Installed apps** in Windows. Your
 | `Ctrl+Shift+N` | Private window |
 | `Ctrl+Tab` | Switch tab |
 | `Ctrl+L` | Address bar |
+| `Ctrl+Shift+V` | Paste and go, in the address bar |
 | `Ctrl+D` / `Ctrl+Shift+O` | Bookmark this page / all bookmarks |
 | `Ctrl+H` / `Ctrl+J` | History / downloads |
 | `Ctrl+F` | Find in page |
@@ -140,6 +147,10 @@ Yes, in **Settings → DNS**. Only Madify uses it, so your Windows settings stay
 
 **Does it run on macOS or Linux?**
 Not yet. [Linux](https://github.com/madriztra/Madify/issues/1) is planned and [macOS](https://github.com/madriztra/Madify/issues/2) is under consideration, with no release date for either. Add a 👍 to the one you want.
+
+## Coming soon: Madify Engine
+
+We are exploring a move from Microsoft WebView2 to our own web engine, **Madify Engine**, in a future update. It is still early and there is no release date yet.
 
 ## Not included yet
 

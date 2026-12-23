@@ -39,7 +39,9 @@
 - DNS terenkripsi: Google, Cloudflare, Quad9, AdGuard, OpenDNS, CleanBrowsing, atau server sendiri
 - Pemblokiran iklan dan pelacak yang umum, plus iklan YouTube dan Spotify
 - Terjemahan halaman langsung di tempat, ke sepuluh bahasa (`Alt+T`)
-- Ekstensi dari Chrome Web Store atau berkas `.crx`
+- Ekstensi dari Chrome Web Store, berkas `.crx`, atau folder
+- Mode warna AMOLED, tampilan ringkas, serta toolbar dan halaman awal yang bisa diatur
+- Daftar situs yang tidak pernah ditidurkan
 - Profil, grup tab, tab tersemat, dan tab vertikal dengan mode ringkas
 - Folder bookmark, serta impor dan ekspor bookmark
 - Bahasa Indonesia, English, Español, 中文, dan العربية
@@ -55,6 +57,10 @@
 
 Madify belum punya tanda tangan digital, jadi Windows SmartScreen bisa memunculkan peringatan. Cocokkan SHA-256 berkasnya dengan halaman rilis sebelum memilih **More info → Run anyway**.
 
+### Versi portable
+
+Unduh **Madify-Portable.zip** dari [rilis terbaru](https://github.com/madriztra/Madify/releases/latest), ekstrak, lalu jalankan `Madify.exe`. Datamu tersimpan di folder `data` di sebelahnya.
+
 ### Pasang lewat PowerShell
 
 Versi 1.0.1 ke atas bisa dipasang tanpa jendela:
@@ -69,6 +75,10 @@ Start-Process $f --silent -Wait
 `Get-FileHash` menampilkan SHA-256, supaya bisa kamu cocokkan dengan halaman rilis. Perintah yang sama juga dipakai untuk memperbarui. Tutup Madify dulu.
 
 **Kebutuhan:** Windows 10 atau 11 (64-bit) dan [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/), yang sudah ada di Windows 11.
+
+## Segera hadir: Madify Engine
+
+Kami sedang menjajaki perpindahan dari Microsoft WebView2 ke mesin web buatan sendiri, **Madify Engine**, di pembaruan mendatang. Masih tahap awal dan belum ada tanggal rilisnya.
 
 ## Linux dan macOS
 
