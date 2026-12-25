@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/madriztra/Madify/releases/latest"><img src="https://img.shields.io/github/v/release/madriztra/Madify?color=e02a55&label=version" alt="Latest version"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-ff7a2f" alt="Windows 10 and 11">
-  <img src="https://img.shields.io/badge/installer-1.9%20MB-ffa63a" alt="Installer size 1.9 MB">
+  <img src="https://img.shields.io/badge/installer-2.1%20MB-ffa63a" alt="Installer size 2.1 MB">
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 
 ## Why Madify
 
-The whole app, from tabs to settings, is native Rust, about 1.4 MB. Web pages are rendered by Microsoft's WebView2 (Chromium), which Windows 11 already includes, so sites work the way you expect. The web engine only starts when you open a website.
+The whole app, from tabs to settings, is native Rust, about 1.6 MB. Web pages are rendered by Microsoft's WebView2 (Chromium), which Windows 11 already includes, so sites work the way you expect. The web engine only starts when you open a website.
 
 ## Built with
 
@@ -48,7 +48,8 @@ The whole app, from tabs to settings, is native Rust, about 1.4 MB. Web pages ar
 
 - **12 themes** that recolor the whole window, with dark mode, AMOLED black, and a soft light mode
 - **6 built-in wallpapers**, or your own image
-- **Downloads** with real speed, time left, pause, and resume
+- **Downloads** with real speed, time left, pause, resume, and a folder of your choice
+- **Media downloads** for direct video and audio files and HLS streams (not YouTube or DRM-protected media)
 - **Encrypted DNS**: Google, Cloudflare, Quad9, AdGuard, OpenDNS, CleanBrowsing, or your own server
 - **Ad and tracker blocking** for common ad networks and trackers, plus YouTube and Spotify ads
 - **Page translation** right in place, in ten languages
@@ -56,8 +57,8 @@ The whole app, from tabs to settings, is native Rust, about 1.4 MB. Web pages ar
 - **Profiles**, tab groups, pinned tabs, and vertical tabs, with a compact mode
 - **Customizable toolbar and start page**, and a compact layout
 - **Sites that never sleep**, for music, chat, and long-running pages
-- **Bookmark folders**, and import and export of bookmarks
-- **Five languages:** English, Indonesia, Español, 中文, العربية
+- **Bookmark folders** you can drag into order, with import from other browsers and export
+- **Six languages:** English, Indonesia, Español, 中文, العربية (with a right-to-left layout), Tiếng Việt
 - Bookmarks, history, private windows, zoom, print, find in page, and session restore
 - Update notices inside the browser, checked against the release's SHA-256 before installing
 
@@ -79,6 +80,12 @@ The whole app, from tabs to settings, is native Rust, about 1.4 MB. Web pages ar
 3. If Madify is already installed, the installer finds it and offers to update it.
 
 Madify is not code-signed yet, so Windows SmartScreen may show a warning. Compare the file's SHA-256 with the one on the release page before choosing **More info → Run anyway**.
+
+Microsoft reviewed the 1.2.1 installer and decided it is not malware. Since 1.2.1 the release files are built in public by GitHub Actions, so you can check that your download comes from the source code with the [GitHub CLI](https://cli.github.com/):
+
+```powershell
+gh attestation verify Madify-Setup.exe --repo madriztra/Madify-Source
+```
 
 ### Portable version
 
@@ -115,6 +122,7 @@ To remove Madify, open **Settings → Apps → Installed apps** in Windows. Your
 | `Ctrl+Tab` | Switch tab |
 | `Ctrl+L` | Address bar |
 | `Ctrl+Shift+V` | Paste and go, in the address bar |
+| `Ctrl+Enter` | Complete a name with `www.` and `.com`, in the address bar |
 | `Ctrl+D` / `Ctrl+Shift+O` | Bookmark this page / all bookmarks |
 | `Ctrl+H` / `Ctrl+J` | History / downloads |
 | `Ctrl+F` | Find in page |

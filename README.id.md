@@ -35,7 +35,8 @@
 ## Fitur lainnya
 
 - 12 tema, 6 wallpaper bawaan atau gambar sendiri, mode gelap, dan mode terang yang lembut
-- Unduhan dengan kecepatan asli, sisa waktu, jeda, dan lanjutkan
+- Unduhan dengan kecepatan asli, sisa waktu, jeda, lanjutkan, dan folder pilihan sendiri
+- Unduh media untuk berkas video dan audio langsung serta HLS (bukan YouTube atau media ber-DRM)
 - DNS terenkripsi: Google, Cloudflare, Quad9, AdGuard, OpenDNS, CleanBrowsing, atau server sendiri
 - Pemblokiran iklan dan pelacak yang umum, plus iklan YouTube dan Spotify
 - Terjemahan halaman langsung di tempat, ke sepuluh bahasa (`Alt+T`)
@@ -44,7 +45,7 @@
 - Daftar situs yang tidak pernah ditidurkan
 - Profil, grup tab, tab tersemat, dan tab vertikal dengan mode ringkas
 - Folder bookmark, serta impor dan ekspor bookmark
-- Bahasa Indonesia, English, Español, 中文, dan العربية
+- Bahasa Indonesia, English, Español, 中文, العربية (tampilan kanan ke kiri), dan Tiếng Việt
 - Bookmark, riwayat, jendela privat, zoom, cetak, cari di halaman, dan pemulihan sesi
 
 ![Pengaturan tema Madify](images/themes.png)
@@ -56,6 +57,12 @@
 3. Kalau Madify sudah terpasang, installer akan mendeteksinya dan menawarkan pembaruan.
 
 Madify belum punya tanda tangan digital, jadi Windows SmartScreen bisa memunculkan peringatan. Cocokkan SHA-256 berkasnya dengan halaman rilis sebelum memilih **More info → Run anyway**.
+
+Microsoft sudah memeriksa installer 1.2.1 dan memutuskan berkas itu bukan malware. Sejak 1.2.1 berkas rilis dibangun secara terbuka oleh GitHub Actions, jadi asalnya bisa dicek dengan [GitHub CLI](https://cli.github.com/):
+
+```powershell
+gh attestation verify Madify-Setup.exe --repo madriztra/Madify-Source
+```
 
 ### Versi portable
 

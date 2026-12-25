@@ -1,5 +1,37 @@
 # Changelog
 
+## 1.2.1 (2026-12-25)
+
+**New**
+
+- **Refined look.** Softer type, a volcano ribbon on every page, and grouped rows in Settings. Same Madify, a little cleaner.
+- **Right-to-left layout.** In Arabic the whole window is now mirrored, not only the text. (#30)
+- **Vietnamese** (Tiếng Việt), contributed by [@PhamTriHien](https://github.com/PhamTriHien).
+- **Download media.** When a page has a direct video or audio file, or an HLS stream, a button in the address bar can save it. It is not available on YouTube, for DRM-protected media, or for live streams. Contributed by [@PhamTriHien](https://github.com/PhamTriHien).
+- **Stop autoplay.** An optional setting that makes video and sound wait until you click the page. (#40)
+- **Bookmarks**: rename them, show only icons on the bar, and drag bookmarks and folders into order. (#37, #38, #41)
+- **Drag a whole tab group** to a new place. (#33)
+- **Choose the download folder.** (#38, #46)
+- **Search the web for selected text**, and **open a link in a background tab**, from the right-click menu. (#36, #38)
+- **`Ctrl+Enter`** in the address bar completes a name with `www.` and `.com`. (#36)
+- **Reading mode icon** in the address bar on pages that support it. (#36)
+- **Import from Firefox**, LibreWolf, and Waterfox.
+- **Copy link** button for the toolbar. Clicking the History, Bookmarks, or Downloads button again closes its page. (#30)
+
+**Fixed**
+
+- **Bookmark import** now finds the bookmarks Chrome keeps for a signed-in Google account. Before, they were skipped, so the import could come back empty.
+- Extensions that replace the new tab page now work. (#34)
+- `Ctrl+Backspace` deletes a word instead of typing a box character. (#35)
+- Tabs reach the top edge of the screen, so you can move the mouse all the way up and click. (#43)
+
+**Microsoft Defender**
+
+- Microsoft reviewed the 1.2.1 installer and decided it is **not malware**. The false `Trojan:Win32/Wacatac.B!ml` detection has been removed. (#45)
+- The release files are now built in public by GitHub Actions, with a build attestation that anyone can check. (#45)
+- The uninstaller no longer starts a hidden command prompt, and `Madify.exe` is stored in the installer in a way scanners can inspect.
+- `Madify-Portable.zip` now also contains the source code of this version.
+
 ## 1.2.0 (2026-12-23)
 
 **New**
