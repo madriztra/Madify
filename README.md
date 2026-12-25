@@ -52,14 +52,16 @@ The whole app, from tabs to settings, is native Rust, about 1.6 MB. Web pages ar
 - **Media downloads** for direct video and audio files and HLS streams (not YouTube or DRM-protected media)
 - **Encrypted DNS**: Google, Cloudflare, Quad9, AdGuard, OpenDNS, CleanBrowsing, or your own server
 - **Ad and tracker blocking** for common ad networks and trackers, plus YouTube and Spotify ads
-- **Page translation** right in place, in ten languages
+- **Page translation** right in place, in 22 languages
 - **Extensions** from the Chrome Web Store, a `.crx` file, or a folder
 - **Profiles**, tab groups, pinned tabs, and vertical tabs, with a compact mode
-- **Customizable toolbar and start page**, and a compact layout
+- **Customizable toolbar and start page**, a compact layout, and an interface size from 90% to 150%
 - **Sites that never sleep**, for music, chat, and long-running pages
+- **Password import** from a CSV file
 - **Bookmark folders** you can drag into order, with import from other browsers and export
 - **Six languages:** English, Indonesia, Español, 中文, العربية (with a right-to-left layout), Tiếng Việt
-- Bookmarks, history, private windows, zoom, print, find in page, and session restore
+- **Zoom for each site**, and an option to darken sites without a dark mode
+- Bookmarks, history, private windows, print, find in page, and session restore
 - Update notices inside the browser, checked against the release's SHA-256 before installing
 
 <table>

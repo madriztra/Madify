@@ -1,5 +1,24 @@
 # Changelog
 
+## 1.2.2 (2026-12-25)
+
+**New**
+
+- **Import passwords** from a CSV file exported by another browser or a password manager: **Settings → General → Import passwords**. They are stored encrypted in Madify's own profile and filled in on the matching sites. (#39)
+- **Ask where to save each file.** An optional setting to choose the folder and name before a download starts. (#46)
+- **Hardware acceleration can be turned off**, for videos that blur or sites that look broken. (#48)
+- **Zoom is remembered for each site.** (#38)
+- **Darken websites.** An optional setting that turns sites without a dark mode dark while Madify is dark. (#38)
+- **Interface size** from 90% to 150%, and **single-color menu icons**. (#30)
+- **12 more languages for page translation**: Portuguese, Italian, Dutch, Polish, Russian, Ukrainian, Turkish, Persian, Hindi, Thai, Malay, and Filipino. (#50)
+
+**Fixed**
+
+- Menus now fit the screen. With 150% scaling or on a small screen, **Settings** and **Exit** could end up below the edge. (#53)
+- Minimizing the window with `Win+D` while the menu is open no longer leaves an empty menu that takes every click. (#52)
+- The extra toolbar buttons stay visible in a half-screen window, as long as they fit. (#41)
+- Google sign-in is not available in the public builds. Madify now says so, instead of asking for a missing `google.json` file. (#49)
+
 ## 1.2.1 (2026-12-25)
 
 **New**

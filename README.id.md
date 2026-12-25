@@ -39,11 +39,13 @@
 - Unduh media untuk berkas video dan audio langsung serta HLS (bukan YouTube atau media ber-DRM)
 - DNS terenkripsi: Google, Cloudflare, Quad9, AdGuard, OpenDNS, CleanBrowsing, atau server sendiri
 - Pemblokiran iklan dan pelacak yang umum, plus iklan YouTube dan Spotify
-- Terjemahan halaman langsung di tempat, ke sepuluh bahasa (`Alt+T`)
+- Terjemahan halaman langsung di tempat, ke 22 bahasa (`Alt+T`)
 - Ekstensi dari Chrome Web Store, berkas `.crx`, atau folder
-- Mode warna AMOLED, tampilan ringkas, serta toolbar dan halaman awal yang bisa diatur
+- Zoom per situs, dan pilihan menggelapkan situs yang tidak punya mode gelap
+- Mode warna AMOLED, tampilan ringkas, ukuran tampilan 90% sampai 150%, serta toolbar dan halaman awal yang bisa diatur
 - Daftar situs yang tidak pernah ditidurkan
 - Profil, grup tab, tab tersemat, dan tab vertikal dengan mode ringkas
+- Impor kata sandi dari berkas CSV
 - Folder bookmark, serta impor dan ekspor bookmark
 - Bahasa Indonesia, English, Español, 中文, العربية (tampilan kanan ke kiri), dan Tiếng Việt
 - Bookmark, riwayat, jendela privat, zoom, cetak, cari di halaman, dan pemulihan sesi
